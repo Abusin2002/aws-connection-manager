@@ -8,8 +8,12 @@ Download the latest Ubuntu `.deb` installer from [GitHub Releases](https://githu
 
 ## Installation
 
+Download and install:
+
 ```bash
-sudo apt install https://github.com/Abusin2002/aws-connection-manager/releases/tag/v1.1.0/aws-connection-manager_1.1.0_amd64_V2.deb
+wget https://github.com/Abusin2002/aws-connection-manager/releases/download/v1.1.0/aws-connection-manager_1.1.0_amd64_V2.deb
+
+sudo apt install ./aws-connection-manager_1.1.0_amd64_V2.deb
 ```
 
 ## Platform
